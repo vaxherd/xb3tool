@@ -559,8 +559,8 @@ hashes = {
     0xCB74AC0D: "SYS_GimmickLocation",
     0x35454DAE: "SYS_PreciousIDGimmick",
     0x8F29BCAF: None,  # Has fields: GimmickID, LocationBdat
-    0x15DE3DDF: None,  # Ferronis hulk startup costs
-    0x6EDF0096: None,  # (Possibly related to 2500 Ether Cylinder quest?) Has fields: Cylinder, ItemCountMin, ItemCountMax, Item
+    0x15DE3DDF: "FLD_DIGBootModule",  # Ferronis hulk startup costs
+    0x6EDF0096: "FLD_DIGItemPlant",  # Has fields: Cylinder, ItemCountMin, ItemCountMax, Item
     0x7729B35C: None,  # Has fields: Condition, Item{Id,Rate}1-10
     0x0A316038: "FLD_CookRecipe",
     0xAF5A7B80: "FLD_CraftCookList",
